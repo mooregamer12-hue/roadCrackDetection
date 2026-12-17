@@ -18,3 +18,9 @@ Start OctoStream on the iPhone first and set URL in the script to the current RT
 
 ## Evidence and limitations
 Notebook mean IoU: Canny 0.0245, U-Net 0.5047 (24 reused validation images). Synthetic single-input GPU benchmark: 43.53 ms. Live tiled accuracy comparison is pending; poster images are AI-generated illustrations. AI assistance was used for implementation guidance and documentation. See paper for limitations.
+
+## Установка
+
+    python -m venv venv
+    venv\Scripts\activate
+    pip install -r requirements.txt
