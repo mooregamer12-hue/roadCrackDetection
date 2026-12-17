@@ -9,7 +9,7 @@ import threading
 import time
 
 URL = "rtsp://100.30.0.84:554/stream"
-MODEL_PATH = "road_crack_unet_model.keras"
+MODEL_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "models", "road_crack_unet_model.keras")
 
 PATCH = 256
 STRIDE = 192

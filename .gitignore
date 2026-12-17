@@ -7,4 +7,7 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 .idea/
+.env
+.DS_Store
+Thumbs.db
 *.log

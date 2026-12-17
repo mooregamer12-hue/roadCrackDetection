@@ -8,7 +8,7 @@ import tensorflow as tf
 import time
 
 URL = "rtsp://192.168.68.56:554/stream"
-MODEL_PATH = "road_crack_unet_model.keras"
+MODEL_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "models", "road_crack_unet_model.keras")
 THRESHOLD = 0.3
 
 # Load trained U-Net
