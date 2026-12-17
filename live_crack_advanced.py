@@ -8,7 +8,7 @@ import tensorflow as tf
 import threading
 import time
 
-URL = "rtsp://100.30.0.55:554/stream"
+URL = "rtsp://100.30.0.84:554/stream"
 MODEL_PATH = "road_crack_unet_model.keras"
 
 PATCH = 256
